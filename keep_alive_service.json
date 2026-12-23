@@ -32,6 +32,7 @@
       "interval": 120,
       "description": "Caetés",
       "expected_status": 200
+      "stts": "pass"
     },
     {
       "url": "https://pretitudes.onrender.com",
@@ -44,6 +45,7 @@
       "interval": 120,
       "description": "sigaa_api_python",
       "expected_status": 200
+      "stts": "pass"
     },
       {
       "url": "https://casa-174.onrender.com/",
