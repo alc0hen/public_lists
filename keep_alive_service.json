@@ -1,3 +1,4 @@
+
 {
   "version": "1.1.0",
   "last_updated": "2026-02-08",
@@ -17,7 +18,7 @@
     },
     {
       "url": "https://keepalive-nzb6.onrender.com/",
-      "interval": 120, 
+      "interval": 120,
       "description": "Keep-Alive Service",
       "expected_status": 200
     },
@@ -31,7 +32,7 @@
       "url": "https://blog.caetes.art.br/",
       "interval": 120,
       "description": "Caetés",
-      "expected_status": 200
+      "expected_status": 200,
       "stts": "pass"
     },
     {
@@ -44,10 +45,10 @@
       "url": "https://sigaa-api-python.onrender.com/",
       "interval": 120,
       "description": "sigaa_api_python",
-      "expected_status": 200
+      "expected_status": 200,
       "stts": "pass"
     },
-      {
+    {
       "url": "https://casa-174.onrender.com/",
       "interval": 120,
       "description": "Casa-174",
@@ -61,4 +62,3 @@
     "config_refresh_interval": 300
   }
 }
-
