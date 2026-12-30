@@ -11,13 +11,13 @@
       "expected_status": 200
     },
     {
-      "url": "https://keepalive-1-mqng.onrender.com/",
+      "url": "https://redis-server-render.onrender.com/",
       "interval": 120,
       "description": "redis_server",
       "expected_status": 200
     },
     {
-      "url": "https://keepalive-nzb6.onrender.com/",
+      "url": "https://keepalive-1-mqng.onrender.com/",
       "interval": 120,
       "description": "Keep-Alive Service",
       "expected_status": 200
